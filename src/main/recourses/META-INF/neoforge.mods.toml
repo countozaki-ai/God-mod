@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="treeyeeter"
+version="1.3.0"
+displayName="Tree Yeeter"
+authors="Count Ozaki"
+description='''Grab whole trees and throw them to turn them into useful drops.'''
+
+[[dependencies.treeyeeter]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.172,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.treeyeeter]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
